@@ -1,0 +1,280 @@
+{
+  "filters": [
+    {
+      "id": "original",
+      "name": "Original",
+      "type": "none",
+      "parameters": {}
+    },
+    {
+      "id": "blackwhite",
+      "name": "Black & White",
+      "type": "grayscale",
+      "parameters": {
+        "amount": 1.0
+      }
+    },
+    {
+      "id": "sepia",
+      "name": "Sepia",
+      "type": "sepia",
+      "parameters": {
+        "amount": 0.8
+      }
+    },
+    {
+      "id": "vintage",
+      "name": "Vintage",
+      "type": "vintage",
+      "parameters": {
+        "brightness": 1.1,
+        "contrast": 1.2,
+        "saturation": 0.8,
+        "vignette": 0.3
+      }
+    },
+    {
+      "id": "warm",
+      "name": "Warm",
+      "type": "temperature",
+      "parameters": {
+        "temperature": 1.2,
+        "tint": 1.1
+      }
+    },
+    {
+      "id": "cool",
+      "name": "Cool",
+      "type": "temperature",
+      "parameters": {
+        "temperature": 0.8,
+        "tint": 0.9
+      }
+    },
+    {
+      "id": "hdr",
+      "name": "HDR",
+      "type": "hdr",
+      "parameters": {
+        "strength": 0.7,
+        "contrast": 1.3
+      }
+    },
+    {
+      "id": "fade",
+      "name": "Fade",
+      "type": "fade",
+      "parameters": {
+        "amount": 0.4,
+        "brightness": 1.1
+      }
+    },
+    {
+      "id": "brightpop",
+      "name": "Bright Pop",
+      "type": "enhance",
+      "parameters": {
+        "brightness": 1.3,
+        "saturation": 1.4,
+        "contrast": 1.1
+      }
+    },
+    {
+      "id": "nashville",
+      "name": "Nashville",
+      "type": "instagram",
+      "parameters": {
+        "warmth": 1.2,
+        "brightness": 1.1,
+        "contrast": 1.2,
+        "saturation": 1.3
+      }
+    },
+    {
+      "id": "valencia",
+      "name": "Valencia",
+      "type": "instagram",
+      "parameters": {
+        "warmth": 1.1,
+        "exposure": 1.08,
+        "contrast": 1.05,
+        "saturation": 1.1
+      }
+    },
+    {
+      "id": "xproii",
+      "name": "X-Pro II",
+      "type": "instagram",
+      "parameters": {
+        "contrast": 1.3,
+        "saturation": 1.2,
+        "vignette": 0.4
+      }
+    },
+    {
+      "id": "lofi",
+      "name": "Lo-Fi",
+      "type": "instagram",
+      "parameters": {
+        "contrast": 1.5,
+        "saturation": 1.1,
+        "vignette": 0.3
+      }
+    },
+    {
+      "id": "earlybird",
+      "name": "Earlybird",
+      "type": "instagram",
+      "parameters": {
+        "warmth": 1.1,
+        "contrast": 1.2,
+        "saturation": 0.9,
+        "vignette": 0.2
+      }
+    },
+    {
+      "id": "sutro",
+      "name": "Sutro",
+      "type": "instagram",
+      "parameters": {
+        "brightness": 0.9,
+        "contrast": 1.3,
+        "saturation": 0.8,
+        "vignette": 0.5
+      }
+    },
+    {
+      "id": "toaster",
+      "name": "Toaster",
+      "type": "instagram",
+      "parameters": {
+        "warmth": 1.3,
+        "contrast": 1.5,
+        "vignette": 0.3
+      }
+    },
+    {
+      "id": "brannan",
+      "name": "Brannan",
+      "type": "instagram",
+      "parameters": {
+        "contrast": 1.4,
+        "saturation": 0.5,
+        "brightness": 1.1
+      }
+    },
+    {
+      "id": "inkwell",
+      "name": "Inkwell",
+      "type": "grayscale",
+      "parameters": {
+        "amount": 1.0,
+        "contrast": 1.2
+      }
+    },
+    {
+      "id": "walden",
+      "name": "Walden",
+      "type": "instagram",
+      "parameters": {
+        "brightness": 1.1,
+        "warmth": 1.1,
+        "saturation": 1.6
+      }
+    },
+    {
+      "id": "hefe",
+      "name": "Hefe",
+      "type": "instagram",
+      "parameters": {
+        "contrast": 1.3,
+        "saturation": 1.4,
+        "vignette": 0.4
+      }
+    },
+    {
+      "id": "hudson",
+      "name": "Hudson",
+      "type": "instagram",
+      "parameters": {
+        "brightness": 1.2,
+        "contrast": 1.1,
+        "saturation": 1.1,
+        "coolness": 1.1
+      }
+    },
+    {
+      "id": "mayfair",
+      "name": "Mayfair",
+      "type": "instagram",
+      "parameters": {
+        "warmth": 1.1,
+        "saturation": 1.1,
+        "contrast": 1.05,
+        "vignette": 0.2
+      }
+    },
+    {
+      "id": "sierra",
+      "name": "Sierra",
+      "type": "instagram",
+      "parameters": {
+        "contrast": 1.2,
+        "saturation": 0.9,
+        "brightness": 1.1,
+        "vignette": 0.25
+      }
+    },
+    {
+      "id": "willow",
+      "name": "Willow",
+      "type": "grayscale",
+      "parameters": {
+        "amount": 0.5,
+        "brightness": 1.1,
+        "contrast": 0.95
+      }
+    },
+    {
+      "id": "rise",
+      "name": "Rise",
+      "type": "instagram",
+      "parameters": {
+        "brightness": 1.15,
+        "warmth": 1.1,
+        "saturation": 1.1,
+        "vignette": 0.15
+      }
+    },
+    {
+      "id": "amaro",
+      "name": "Amaro",
+      "type": "instagram",
+      "parameters": {
+        "brightness": 1.1,
+        "contrast": 1.1,
+        "saturation": 1.3
+      }
+    },
+    {
+      "id": "clarendon",
+      "name": "Clarendon",
+      "type": "instagram",
+      "parameters": {
+        "brightness": 1.1,
+        "contrast": 1.2,
+        "saturation": 1.35
+      }
+    },
+    {
+      "id": "gingham",
+      "name": "Gingham",
+      "type": "instagram",
+      "parameters": {
+        "brightness": 1.05,
+        "contrast": 0.95,
+        "saturation": 0.85
+      }
+    }
+  ]
+}

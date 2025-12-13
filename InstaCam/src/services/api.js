@@ -1,9 +1,7 @@
 import axios from 'axios';
 
-// Update this URL after deploying to Render
-const API_BASE_URL = __DEV__ 
-  ? 'http://localhost:3000' 
-  : 'https://your-app.onrender.com'; // Replace with your Render URL
+// Always use production API URL (Render deployment)
+const API_BASE_URL = 'https://instacam.onrender.com';
 
 const api = axios.create({
   baseURL: API_BASE_URL,
